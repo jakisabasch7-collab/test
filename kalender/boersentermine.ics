@@ -131,4 +131,40 @@ DESCRIPTION:Das Abend-Briefing ist fertig.\nAnhören: https://claude.ai/artifact
 URL:https://claude.ai/artifact/UV575fF7Gmb3vA85shx3yP
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:15793112-f5d2-4561-ad05-45fd29a9a332@aktien-briefing-morgen
+DTSTAMP:20261204T215655Z
+DTSTART;TZID=Europe/Berlin:20261211T091000
+DTEND;TZID=Europe/Berlin:20261211T091500
+SUMMARY:☀️ Heute 22:00: Anthropic kommt in die Russell-Indizes
+DESCRIPTION:Erinnerung für heute. Details stehen im Termin um 22:00 Uhr.\nKeine Anlageberatung.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:433b1c59-a465-4ae6-ac8d-8a45a2aab679@aktien-briefing-morgen
+DTSTAMP:20261204T215655Z
+DTSTART;TZID=Europe/Berlin:20261215T091000
+DTEND;TZID=Europe/Berlin:20261215T091500
+SUMMARY:☀️ Heute 15:30: Anthropic: erste Verkäufe der Altaktionäre
+DESCRIPTION:Erinnerung für heute. Details stehen im Termin um 15:30 Uhr.\nKeine Anlageberatung.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3dc40940-2d87-4393-9d69-a0d94ce55ecb@aktien-briefing-morgen
+DTSTAMP:20261204T215655Z
+DTSTART;TZID=Europe/Berlin:20261218T091000
+DTEND;TZID=Europe/Berlin:20261218T091500
+SUMMARY:☀️ Heute 21:50: Indexfonds kaufen Anthropic (Nasdaq-100)
+DESCRIPTION:Erinnerung für heute. Details stehen im Termin um 21:50 Uhr.\nKeine Anlageberatung.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e1c08cbd-9baf-44da-b46c-a59e38d270e0@aktien-briefing-morgen
+DTSTAMP:20261204T215655Z
+DTSTART;TZID=Europe/Berlin:20261221T091000
+DTEND;TZID=Europe/Berlin:20261221T091500
+SUMMARY:☀️ Heute 15:30: Anthropic erstmals im Nasdaq-100
+DESCRIPTION:Erinnerung für heute. Details stehen im Termin um 15:30 Uhr.\nKeine Anlageberatung.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
