@@ -24,4 +24,61 @@ TZOFFSETTO:+0200
 TZNAME:MESZ
 END:DAYLIGHT
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:20bd6b04-010b-4a80-988b-48660c5f2aa1@aktien-briefing
+DTSTAMP:20261204T213636Z
+DTSTART;TZID=Europe/Berlin:20261211T220000
+DTEND;TZID=Europe/Berlin:20261211T223000
+SUMMARY:📈 Anthropic kommt in die Russell-Indizes
+DESCRIPTION:Mit Börsenschluss gehört Anthropic zu den großen US-Indizes von Russell. Indexfonds müssen die Aktie kaufen. Ab Mo 14.12. dürfen die Banken\, die den Börsengang begleitet haben\, erstmals Analysen und Kursziele veröffentlichen.\nKeine Anlageberatung.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anthropic kommt in die Russell-Indizes
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:385319dd-bafb-4e0b-8033-2c4eb3aeacf5@aktien-briefing
+DTSTAMP:20261204T213636Z
+DTSTART;TZID=Europe/Berlin:20261215T153000
+DTEND;TZID=Europe/Berlin:20261215T160000
+SUMMARY:📈 Anthropic: erste Verkäufe der Altaktionäre
+DESCRIPTION:Die erste Haltefrist (Lock-up) endet. Frühinvestoren dürfen ab US-Börsenstart erstmals verkaufen\, insgesamt werden rund 303 Mio. Aktien frei. Das kann den Kurs drücken\, oft schon in den Tagen davor.\nKeine Anlageberatung.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anthropic: erste Verkäufe der Altaktionäre
+TRIGGER:-PT19H30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anthropic: erste Verkäufe der Altaktionäre
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5d30751f-fce3-40b3-85ec-8d521f662ce3@aktien-briefing
+DTSTAMP:20261204T213636Z
+DTSTART;TZID=Europe/Berlin:20261218T215000
+DTEND;TZID=Europe/Berlin:20261218T220000
+SUMMARY:📈 Indexfonds kaufen Anthropic (Nasdaq-100)
+DESCRIPTION:In der Schlussauktion kaufen Nasdaq-100-Fonds Anthropic-Aktien\, laut JPMorgan für ca. 12\,7 Mrd. $. Diese Nachfrage kann den Kurs stützen.\nKeine Anlageberatung.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Indexfonds kaufen Anthropic (Nasdaq-100)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:120a0b02-1f95-4d85-b3f7-828d17677abc@aktien-briefing
+DTSTAMP:20261204T213636Z
+DTSTART;TZID=Europe/Berlin:20261221T153000
+DTEND;TZID=Europe/Berlin:20261221T160000
+SUMMARY:📈 Anthropic erstmals im Nasdaq-100
+DESCRIPTION:Erster Handelstag im wichtigsten Tech-Index. Oft ist der Effekt schon vorher eingepreist\, am Tag selbst passiert meist weniger als erwartet.\nKeine Anlageberatung.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anthropic erstmals im Nasdaq-100
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
 END:VCALENDAR
