@@ -101,49 +101,34 @@ END:VEVENT
 BEGIN:VEVENT
 UID:3dbbd195-d743-4546-8b5c-23bedaa7fcf4@aktien-briefing
 DTSTAMP:20261204T214722Z
-DTSTART;TZID=Europe/Berlin:20261205T080000
-DTEND;TZID=Europe/Berlin:20261205T081500
+DTSTART;TZID=Europe/Berlin:20261205T081000
+DTEND;TZID=Europe/Berlin:20261205T082500
 RRULE:FREQ=DAILY
 SUMMARY:🎧 Morgen-Briefing ist da
 DESCRIPTION:Das Morgen-Briefing ist fertig.\nAnhören: https://claude.ai/artifact/UV575fF7Gmb3vA85shx3yP\nDen ganzen Bericht findest du in der Claude-App unter Code → Uhr-Symbol → Aktien-News Briefing → Verlauf.
 URL:https://claude.ai/artifact/UV575fF7Gmb3vA85shx3yP
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:🎧 Morgen-Briefing ist da
-TRIGGER:PT0S
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5fe4297f-2104-4df9-9e3d-a5aef9328e60@aktien-briefing
 DTSTAMP:20261204T214722Z
-DTSTART;TZID=America/New_York:20261207T084500
-DTEND;TZID=America/New_York:20261207T090000
+DTSTART;TZID=America/New_York:20261207T085500
+DTEND;TZID=America/New_York:20261207T091000
 RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR
 SUMMARY:🔔 Briefing vor US-Börsenstart ist da
 DESCRIPTION:Das Briefing vor dem US-Börsenstart ist fertig.\nAnhören: https://claude.ai/artifact/UV575fF7Gmb3vA85shx3yP\nDen ganzen Bericht findest du in der Claude-App unter Code → Uhr-Symbol → Aktien-Briefing vor US-Börsenstart → Verlauf.
 URL:https://claude.ai/artifact/UV575fF7Gmb3vA85shx3yP
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:🔔 Briefing vor US-Börsenstart ist da
-TRIGGER:PT0S
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:161f6969-8aa7-4ffd-87b4-76111a33efd8@aktien-briefing
 DTSTAMP:20261204T214722Z
-DTSTART;TZID=Europe/Berlin:20261204T200000
-DTEND;TZID=Europe/Berlin:20261204T201500
+DTSTART;TZID=Europe/Berlin:20261204T201000
+DTEND;TZID=Europe/Berlin:20261204T202500
 RRULE:FREQ=DAILY
 SUMMARY:🌙 Abend-Briefing ist da
 DESCRIPTION:Das Abend-Briefing ist fertig.\nAnhören: https://claude.ai/artifact/UV575fF7Gmb3vA85shx3yP\nDen ganzen Bericht findest du in der Claude-App unter Code → Uhr-Symbol → Aktien-News Briefing → Verlauf.
 URL:https://claude.ai/artifact/UV575fF7Gmb3vA85shx3yP
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:🌙 Abend-Briefing ist da
-TRIGGER:PT0S
-END:VALARM
 END:VEVENT
 END:VCALENDAR
