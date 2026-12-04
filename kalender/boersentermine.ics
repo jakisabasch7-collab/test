@@ -1,0 +1,144 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aktien-Briefing//DE
+X-WR-CALNAME:📈 Börsentermine
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:STANDARD
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:MEZ
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:MESZ
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a431327a-7f28-446a-860b-bd073182d33a@aktien-briefing
+DTSTAMP:20261204T211141Z
+DTSTART;TZID=Europe/Berlin:20261209T200000
+DTEND;TZID=Europe/Berlin:20261209T203000
+SUMMARY:📈 Fed Zinsentscheid
+DESCRIPTION:Erwartet: Zinserhöhung um 0\,25 Prozentpunkte. Starke Bewegungen bei Tech-Aktien und ETFs möglich. Pressekonferenz ab 20:30.\nKeine Anlageberatung.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed Zinsentscheid
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7bdc312e-bfdb-49c2-b36d-391d77658102@aktien-briefing
+DTSTAMP:20261204T211141Z
+DTSTART;TZID=Europe/Berlin:20261210T143000
+DTEND;TZID=Europe/Berlin:20261210T150000
+SUMMARY:📈 US-Inflation (CPI) November
+DESCRIPTION:Inflationsdaten um 14:30. Wichtig für Zinsen\, Tech-Aktien und ETFs.\nKeine Anlageberatung.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:US-Inflation (CPI) November
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:47fb6897-e34d-43d1-a1fe-7ccb152d34b6@aktien-briefing
+DTSTAMP:20261204T211141Z
+DTSTART;TZID=Europe/Berlin:20261211T220000
+DTEND;TZID=Europe/Berlin:20261211T223000
+SUMMARY:📈 Anthropic: Aufnahme in Russell-Indizes
+DESCRIPTION:Nach Börsenschluss. Ab 14.12. Handel im Index. Danach dürfen die IPO-Banken Analysen zu Anthropic veröffentlichen.\nKeine Anlageberatung.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anthropic: Aufnahme in Russell-Indizes
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f8385c81-bb84-4aea-8da5-36a336ec02a3@aktien-briefing
+DTSTAMP:20261204T211141Z
+DTSTART;TZID=Europe/Berlin:20261215T153000
+DTEND;TZID=Europe/Berlin:20261215T163000
+SUMMARY:📈 Anthropic: Ende 1. Haltefrist (Lock-up)
+DESCRIPTION:Rund 303 Mio. Aktien werden frei handelbar. Möglicher Verkaufsdruck. Außerdem: Coca-Cola zahlt Dividende 0\,53 $.\nKeine Anlageberatung.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anthropic: Ende 1. Haltefrist (Lock-up)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5a119133-9fe3-41ae-a683-bc26df4f8927@aktien-briefing
+DTSTAMP:20261204T211141Z
+DTSTART;TZID=Europe/Berlin:20261218T215000
+DTEND;TZID=Europe/Berlin:20261218T220000
+SUMMARY:📈 Anthropic: Indexfonds kaufen für Nasdaq-100
+DESCRIPTION:Letzter Handelstag vor der Aufnahme. Indexfonds kaufen laut JPMorgan für ca. 12\,7 Mrd. $ meist zum Börsenschluss.\nKeine Anlageberatung.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anthropic: Indexfonds kaufen für Nasdaq-100
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:03aff54d-c2cc-4e7b-9ea4-2d3ad085119d@aktien-briefing
+DTSTAMP:20261204T211141Z
+DTSTART;TZID=Europe/Berlin:20261221T153000
+DTEND;TZID=Europe/Berlin:20261221T163000
+SUMMARY:📈 Anthropic im Nasdaq-100
+DESCRIPTION:Erster Handelstag von Anthropic im Nasdaq-100.\nKeine Anlageberatung.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anthropic im Nasdaq-100
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:83332dc2-2b00-4ff6-9674-b6035cba0be4@aktien-briefing
+DTSTAMP:20261204T211141Z
+DTSTART;TZID=Europe/Berlin:20270105T153000
+DTEND;TZID=Europe/Berlin:20270105T163000
+SUMMARY:📈 Anthropic: weitere Lock-up-Stufe
+DESCRIPTION:Weitere Altaktionärs-Aktien werden frei. Möglicher Verkaufsdruck.\nKeine Anlageberatung.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anthropic: weitere Lock-up-Stufe
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:021988f3-13f0-4d4f-9555-0d5e82c71dbb@aktien-briefing
+DTSTAMP:20261204T211141Z
+DTSTART;TZID=Europe/Berlin:20270119T153000
+DTEND;TZID=Europe/Berlin:20270119T163000
+SUMMARY:📈 Anthropic: weitere Lock-up-Stufe
+DESCRIPTION:Weitere Altaktionärs-Aktien werden frei. Möglicher Verkaufsdruck.\nKeine Anlageberatung.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anthropic: weitere Lock-up-Stufe
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6e9d6c52-6a67-47b8-ae7e-2742b76880e4@aktien-briefing
+DTSTAMP:20261204T211141Z
+DTSTART;TZID=Europe/Berlin:20270202T153000
+DTEND;TZID=Europe/Berlin:20270202T163000
+SUMMARY:📈 Anthropic: weitere Lock-up-Stufe
+DESCRIPTION:Weitere Altaktionärs-Aktien werden frei. Möglicher Verkaufsdruck.\nKeine Anlageberatung.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anthropic: weitere Lock-up-Stufe
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
